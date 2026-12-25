@@ -1,4 +1,4 @@
-![Mofaji GIF](https://c.tenor.com/kmHEH_VM-y4AAAAM/spy-x-family-spy-family.gif)
+
 # Hi, I'm Faizaan Fareed 👋
 
 **BI Consultant & Developer | SAP · Power BI · Data Engineering · Agentic BI**
